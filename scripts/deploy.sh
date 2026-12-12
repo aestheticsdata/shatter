@@ -20,7 +20,7 @@ BACKUP_DIR="${BACKUP_DIR:-$WEB_ROOT_BASE/front.bak}"
 RELEASES_DIR="$WEB_ROOT_BASE/front-releases"
 HEALTHCHECK_URL="${HEALTHCHECK_URL:-https://shatter.1991computer.com/}"
 EXPECTED_HTML_MARKER="${EXPECTED_HTML_MARKER:-SHATTER}"
-MAX_RELEASES_TO_KEEP="${MAX_RELEASES_TO_KEEP:-20}"
+MAX_RELEASES_TO_KEEP="${MAX_RELEASES_TO_KEEP:-2}"
 BUILD_BASE_PATH="${BUILD_BASE_PATH:-./}"
 
 # The branch a deploy is allowed to ship. The tree must be clean and level with it — see
